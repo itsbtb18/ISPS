@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}Keynote Speakers | ISPS 2027{% endblock %}
+
+{% block content %}
+<div class="space-y-8">
+  <nav class="text-sm text-slate-500" aria-label="Breadcrumb">
+    <ol class="flex flex-wrap items-center gap-2">
+      <li><a href="{% url 'home' %}" class="font-medium text-slate-600 transition hover:text-skybrand">Home</a></li>
+      <li class="text-slate-300">/</li>
+      <li><a href="{% url 'conference_program' %}" class="font-medium text-slate-600 transition hover:text-skybrand">Program</a></li>
+      <li class="text-slate-300">/</li>
+      <li class="font-medium text-skybrand">Keynote Speakers</li>
+    </ol>
+  </nav>
+
+  <section class="space-y-4">
+    <p class="inline-flex rounded-full bg-skybrand/10 px-4 py-2 text-sm font-semibold text-skybrand">ISPS 2027</p>
+    <h1 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Keynote Speakers</h1>
+    <p class="max-w-3xl text-base leading-7 text-slate-600">Three invited keynote profiles are shown below in a clean card-based layout, ready for the official speaker announcements.</p>
+  </section>
+
+  <section class="grid gap-6 lg:grid-cols-3">
+    <article class="overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white shadow-soft transition hover:-translate-y-1 hover:border-skybrand/20">
+      <div class="aspect-[4/3] bg-slate-100">
+        <div class="flex h-full items-center justify-center border-b border-dashed border-slate-300 text-sm font-semibold uppercase tracking-[0.26em] text-slate-400">Photo</div>
+      </div>
+      <div class="space-y-3 p-6">
+        <h2 class="text-xl font-semibold text-slate-900">Professor Amina Benali</h2>
+        <p class="text-sm font-medium text-skybrand">University of Algiers</p>
+        <p class="text-sm leading-7 text-slate-600"><span class="font-semibold text-slate-900">Talk Title:</span> Intelligent Systems for Adaptive Scientific Infrastructure</p>
+      </div>
+    </article>
+
+    <article class="overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white shadow-soft transition hover:-translate-y-1 hover:border-skybrand/20">
+      <div class="aspect-[4/3] bg-slate-100">
+        <div class="flex h-full items-center justify-center border-b border-dashed border-slate-300 text-sm font-semibold uppercase tracking-[0.26em] text-slate-400">Photo</div>
+      </div>
+      <div class="space-y-3 p-6">
+        <h2 class="text-xl font-semibold text-slate-900">Professor Karim Haddad</h2>
+        <p class="text-sm font-medium text-skybrand">USTHB</p>
+        <p class="text-sm leading-7 text-slate-600"><span class="font-semibold text-slate-900">Talk Title:</span> Scalable AI Pipelines for Data-Intensive Environments</p>
+      </div>
+    </article>
+
+    <article class="overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white shadow-soft transition hover:-translate-y-1 hover:border-skybrand/20">
+      <div class="aspect-[4/3] bg-slate-100">
+        <div class="flex h-full items-center justify-center border-b border-dashed border-slate-300 text-sm font-semibold uppercase tracking-[0.26em] text-slate-400">Photo</div>
+      </div>
+      <div class="space-y-3 p-6">
+        <h2 class="text-xl font-semibold text-slate-900">Professor Sara Mokrani</h2>
+        <p class="text-sm font-medium text-skybrand">Sorbonne University</p>
+        <p class="text-sm leading-7 text-slate-600"><span class="font-semibold text-slate-900">Talk Title:</span> Cloud-Native Architectures for Intelligent Research Platforms</p>
+      </div>
+    </article>
+  </section>
+</div>
+{% endblock %}

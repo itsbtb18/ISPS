@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}Track 2 | ISPS 2027{% endblock %}
+
+{% block content %}
+<div class="space-y-8">
+  <nav class="text-sm text-slate-500" aria-label="Breadcrumb">
+    <ol class="flex flex-wrap items-center gap-2">
+      <li><a href="{% url 'home' %}" class="font-medium text-slate-600 transition hover:text-skybrand">Home</a></li>
+      <li class="text-slate-300">/</li>
+      <li><a href="{% url 'main_track' %}" class="font-medium text-slate-600 transition hover:text-skybrand">Call for Papers</a></li>
+      <li class="text-slate-300">/</li>
+      <li class="font-medium text-skybrand">Track 2</li>
+    </ol>
+  </nav>
+
+  <section class="space-y-4">
+    <p class="inline-flex rounded-full bg-skybrand/10 px-4 py-2 text-sm font-semibold text-skybrand">ISPS 2027</p>
+    <h1 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Track 2: Intelligent Data Architectures</h1>
+    <p class="max-w-3xl text-base leading-7 text-slate-600">This track welcomes papers addressing intelligent data modeling, data-centric architectures, and the design of robust pipelines for scalable analytics.</p>
+  </section>
+
+  <section class="grid gap-6 lg:grid-cols-[1.25fr_0.75fr]">
+    <div class="rounded-[1.75rem] border border-slate-200 bg-white p-6 shadow-soft sm:p-8">
+      <div class="space-y-4">
+        <h2 class="text-xl font-semibold text-slate-900">Scope and Focus</h2>
+        <p class="leading-8 text-slate-600">Track 2 is designed for contributions that combine scientific rigor with practical relevance. The intended topics include data-aware system design, adaptive pipelines, metadata management, distributed storage strategies, and architectural patterns that support intelligent services at scale.</p>
+        <p class="leading-8 text-slate-600">Authors are encouraged to present novel methods, prototypes, or empirical evaluations that can advance the state of the art in data architectures for modern intelligent systems.</p>
+      </div>
+    </div>
+
+    <aside class="rounded-[1.75rem] border border-slate-200 bg-slate-50 p-6 shadow-soft sm:p-8">
+      <div class="space-y-4">
+        <h2 class="text-lg font-semibold text-slate-900">Submission Notes</h2>
+        <ul class="space-y-3 text-sm leading-7 text-slate-600">
+          <li class="rounded-2xl border border-white bg-white px-4 py-3">Focus on data architecture, distributed storage, and reproducible evaluation.</li>
+          <li class="rounded-2xl border border-white bg-white px-4 py-3">Highlight architecture-level contributions and measurable scalability gains.</li>
+          <li class="rounded-2xl border border-white bg-white px-4 py-3">Use this template as the model for Tracks 2 to 6.</li>
+        </ul>
+      </div>
+    </aside>
+  </section>
+</div>
+{% endblock %}

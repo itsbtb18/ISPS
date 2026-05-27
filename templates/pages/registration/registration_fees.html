@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block title %}Registration Fees | ISPS 2027{% endblock %}
+
+{% block content %}
+<div class="space-y-8">
+  <nav class="text-sm text-slate-500" aria-label="Breadcrumb">
+    <ol class="flex flex-wrap items-center gap-2">
+      <li><a href="{% url 'home' %}" class="font-medium text-slate-600 transition hover:text-skybrand">Home</a></li>
+      <li class="text-slate-300">/</li>
+      <li class="font-medium text-skybrand">Registration</li>
+    </ol>
+  </nav>
+
+  <section class="space-y-4">
+    <p class="inline-flex rounded-full bg-skybrand/10 px-4 py-2 text-sm font-semibold text-skybrand">ISPS 2027</p>
+    <h1 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Registration Fees</h1>
+    <p class="max-w-3xl text-base leading-7 text-slate-600">A clear tariff grid for conference participants, designed for quick reading and future updates.</p>
+  </section>
+
+  <section class="overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white shadow-soft">
+    <div class="overflow-x-auto">
+      <table class="min-w-full divide-y divide-slate-200 text-left">
+        <thead class="bg-slate-50">
+          <tr>
+            <th scope="col" class="px-6 py-4 text-sm font-semibold uppercase tracking-[0.18em] text-slate-500 sm:px-8">Category</th>
+            <th scope="col" class="px-6 py-4 text-sm font-semibold uppercase tracking-[0.18em] text-slate-500 sm:px-8">Fee</th>
+            <th scope="col" class="px-6 py-4 text-sm font-semibold uppercase tracking-[0.18em] text-slate-500 sm:px-8">Note</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-200 bg-white">
+          <tr class="hover:bg-skybrand/5">
+            <td class="px-6 py-5 text-sm font-medium text-slate-900 sm:px-8">Auteur Étudiant</td>
+            <td class="px-6 py-5 sm:px-8"><span class="inline-flex rounded-full bg-skybrand px-3 py-1.5 text-sm font-semibold text-white">120 EUR</span></td>
+            <td class="px-6 py-5 text-sm text-slate-600 sm:px-8">Reduced student author rate</td>
+          </tr>
+          <tr class="hover:bg-skybrand/5">
+            <td class="px-6 py-5 text-sm font-medium text-slate-900 sm:px-8">Auteur Régulier</td>
+            <td class="px-6 py-5 sm:px-8"><span class="inline-flex rounded-full bg-skybrand px-3 py-1.5 text-sm font-semibold text-white">180 EUR</span></td>
+            <td class="px-6 py-5 text-sm text-slate-600 sm:px-8">Standard author registration</td>
+          </tr>
+          <tr class="hover:bg-skybrand/5">
+            <td class="px-6 py-5 text-sm font-medium text-slate-900 sm:px-8">Participant sans article</td>
+            <td class="px-6 py-5 sm:px-8"><span class="inline-flex rounded-full bg-skybrand px-3 py-1.5 text-sm font-semibold text-white">90 EUR</span></td>
+            <td class="px-6 py-5 text-sm text-slate-600 sm:px-8">Attendance only, no paper submission</td>
+          </tr>
+          <tr class="hover:bg-skybrand/5">
+            <td class="px-6 py-5 text-sm font-medium text-slate-900 sm:px-8">Professionnel national / international</td>
+            <td class="px-6 py-5 sm:px-8"><span class="inline-flex rounded-full bg-skybrand px-3 py-1.5 text-sm font-semibold text-white">240 EUR</span></td>
+            <td class="px-6 py-5 text-sm text-slate-600 sm:px-8">Corporate and industry participant fee</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
+{% endblock %}

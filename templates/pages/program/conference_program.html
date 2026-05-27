@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+{% block title %}Conference Program | ISPS 2027{% endblock %}
+
+{% block content %}
+<div class="space-y-8">
+  <nav class="text-sm text-slate-500" aria-label="Breadcrumb">
+    <ol class="flex flex-wrap items-center gap-2">
+      <li><a href="{% url 'home' %}" class="font-medium text-slate-600 transition hover:text-skybrand">Home</a></li>
+      <li class="text-slate-300">/</li>
+      <li><a href="{% url 'conference_program' %}" class="font-medium text-slate-600 transition hover:text-skybrand">Program</a></li>
+      <li class="text-slate-300">/</li>
+      <li class="font-medium text-skybrand">Conference Program</li>
+    </ol>
+  </nav>
+
+  <section class="space-y-4">
+    <p class="inline-flex rounded-full bg-skybrand/10 px-4 py-2 text-sm font-semibold text-skybrand">ISPS 2027</p>
+    <h1 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Conference Program</h1>
+    <p class="max-w-3xl text-base leading-7 text-slate-600">A fictive hour-by-hour program preview for the conference day, built as a clean vertical timeline inspired by IEEE-style academic layouts.</p>
+  </section>
+
+  <section class="rounded-[1.75rem] border border-slate-200 bg-white p-6 shadow-soft sm:p-8">
+    <div class="relative space-y-6 border-l-2 border-skybrand/20 pl-6 sm:pl-8">
+      <article class="relative">
+        <span class="absolute -left-[2.1rem] top-1 flex h-5 w-5 items-center justify-center rounded-full border-4 border-white bg-skybrand"></span>
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 transition hover:border-skybrand/20 hover:bg-skybrand/5">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-skybrand">08:30 - 09:00</p>
+          <h2 class="mt-2 text-lg font-semibold text-slate-900">Welcome Check-in</h2>
+          <p class="mt-2 text-sm leading-7 text-slate-600">Registration, badge pickup, and morning coffee in the conference lobby.</p>
+        </div>
+      </article>
+
+      <article class="relative">
+        <span class="absolute -left-[2.1rem] top-1 flex h-5 w-5 items-center justify-center rounded-full border-4 border-white bg-skybrand"></span>
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 transition hover:border-skybrand/20 hover:bg-skybrand/5">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-skybrand">09:00 - 10:00</p>
+          <h2 class="mt-2 text-lg font-semibold text-slate-900">Keynote</h2>
+          <p class="mt-2 text-sm leading-7 text-slate-600">Opening keynote on intelligent systems and the future of scalable processing at academic and industrial scale.</p>
+        </div>
+      </article>
+
+      <article class="relative">
+        <span class="absolute -left-[2.1rem] top-1 flex h-5 w-5 items-center justify-center rounded-full border-4 border-white bg-skybrand"></span>
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 transition hover:border-skybrand/20 hover:bg-skybrand/5">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-skybrand">10:15 - 12:30</p>
+          <h2 class="mt-2 text-lg font-semibold text-slate-900">Session 1</h2>
+          <p class="mt-2 text-sm leading-7 text-slate-600">Parallel paper presentations, moderated discussion, and audience questions for the first scientific block.</p>
+        </div>
+      </article>
+
+      <article class="relative">
+        <span class="absolute -left-[2.1rem] top-1 flex h-5 w-5 items-center justify-center rounded-full border-4 border-white bg-skybrand"></span>
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 transition hover:border-skybrand/20 hover:bg-skybrand/5">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-skybrand">12:30 - 14:00</p>
+          <h2 class="mt-2 text-lg font-semibold text-slate-900">Lunch Break</h2>
+          <p class="mt-2 text-sm leading-7 text-slate-600">Networking lunch and informal discussions between speakers, students, and attendees.</p>
+        </div>
+      </article>
+
+      <article class="relative">
+        <span class="absolute -left-[2.1rem] top-1 flex h-5 w-5 items-center justify-center rounded-full border-4 border-white bg-skybrand"></span>
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 transition hover:border-skybrand/20 hover:bg-skybrand/5">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-skybrand">14:00 - 16:30</p>
+          <h2 class="mt-2 text-lg font-semibold text-slate-900">Session 2</h2>
+          <p class="mt-2 text-sm leading-7 text-slate-600">Continuation of parallel talks, technical exchange, and live feedback around selected accepted papers.</p>
+        </div>
+      </article>
+
+      <article class="relative">
+        <span class="absolute -left-[2.1rem] top-1 flex h-5 w-5 items-center justify-center rounded-full border-4 border-white bg-skybrand"></span>
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 transition hover:border-skybrand/20 hover:bg-skybrand/5">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-skybrand">16:45 - 17:15</p>
+          <h2 class="mt-2 text-lg font-semibold text-slate-900">Closing Remarks</h2>
+          <p class="mt-2 text-sm leading-7 text-slate-600">Summary of the day, acknowledgements, and announcement of the next conference milestones.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+</div>
+{% endblock %}

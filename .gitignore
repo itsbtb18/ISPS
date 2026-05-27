@@ -1,4 +1,7 @@
 venv/
+Lib/
+Scripts/
+.vscode/
 *.pyc
 db.sqlite3
 __pycache__/

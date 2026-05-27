@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block title %}Main Track | ISPS 2027{% endblock %}
+
+{% block content %}
+<div class="space-y-8">
+  <nav class="text-sm text-slate-500" aria-label="Breadcrumb">
+    <ol class="flex flex-wrap items-center gap-2">
+      <li><a href="{% url 'home' %}" class="font-medium text-slate-600 transition hover:text-skybrand">Home</a></li>
+      <li class="text-slate-300">/</li>
+      <li><a href="{% url 'main_track' %}" class="font-medium text-slate-600 transition hover:text-skybrand">Call for Papers</a></li>
+      <li class="text-slate-300">/</li>
+      <li class="font-medium text-skybrand">Main Track</li>
+    </ol>
+  </nav>
+
+  <section class="space-y-4">
+    <p class="inline-flex rounded-full bg-skybrand/10 px-4 py-2 text-sm font-semibold text-skybrand">ISPS 2027</p>
+    <h1 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Main Track</h1>
+    <p class="max-w-3xl text-base leading-7 text-slate-600">The main track of ISPS 2027 focuses on the core scientific directions of the conference and welcomes original work in the following areas.</p>
+  </section>
+
+  <section class="rounded-[1.75rem] border border-slate-200 bg-slate-50 p-6 shadow-soft sm:p-8">
+    <div class="rounded-[1.5rem] border border-white bg-white p-6 sm:p-8">
+      <ul class="grid gap-4 sm:grid-cols-2">
+        <li class="flex items-start gap-4 rounded-2xl border border-slate-200 bg-slate-50 p-4 transition hover:border-skybrand/20 hover:bg-skybrand/5">
+          <span class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-skybrand/10 text-sm font-bold text-skybrand">01</span>
+          <span class="text-sm leading-7 text-slate-700"><span class="font-semibold text-slate-900">Intelligent Systems</span> for decision support, adaptive computing, and advanced reasoning.</span>
+        </li>
+        <li class="flex items-start gap-4 rounded-2xl border border-slate-200 bg-slate-50 p-4 transition hover:border-skybrand/20 hover:bg-skybrand/5">
+          <span class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-skybrand/10 text-sm font-bold text-skybrand">02</span>
+          <span class="text-sm leading-7 text-slate-700"><span class="font-semibold text-slate-900">Scalable Processing</span> for parallel algorithms, distributed systems, and large-scale workloads.</span>
+        </li>
+        <li class="flex items-start gap-4 rounded-2xl border border-slate-200 bg-slate-50 p-4 transition hover:border-skybrand/20 hover:bg-skybrand/5">
+          <span class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-skybrand/10 text-sm font-bold text-skybrand">03</span>
+          <span class="text-sm leading-7 text-slate-700"><span class="font-semibold text-slate-900">Cloud Computing</span> for elastic infrastructures, orchestration, and service-oriented platforms.</span>
+        </li>
+        <li class="flex items-start gap-4 rounded-2xl border border-slate-200 bg-slate-50 p-4 transition hover:border-skybrand/20 hover:bg-skybrand/5">
+          <span class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-skybrand/10 text-sm font-bold text-skybrand">04</span>
+          <span class="text-sm leading-7 text-slate-700"><span class="font-semibold text-slate-900">Artificial Intelligence</span> for machine learning, data-driven optimization, and intelligent automation.</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+</div>
+{% endblock %}
