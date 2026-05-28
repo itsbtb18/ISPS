@@ -3,14 +3,16 @@
 
 {% block title %}ISPS 2027 | Accueil{% endblock %}
 
+{% block content_section_classes %}w-full px-0 pt-0{% endblock %}
+
 {% block content %}
 <div class="space-y-8">
-  <section class="relative isolate w-screen overflow-hidden bg-slate-900 px-6 py-10 shadow-soft sm:px-10 sm:py-14 lg:px-12 lg:py-16">
+  <section class="relative isolate w-screen overflow-hidden bg-slate-900 shadow-soft">
     <div class="absolute inset-0 bg-[url('{% static 'images/algiers_bg.jpg' %}')] bg-cover bg-center bg-no-repeat"></div>
     <div class="absolute inset-0 bg-slate-950/55"></div>
     <div class="absolute inset-0 bg-[linear-gradient(135deg,rgba(15,23,42,0.86),rgba(15,23,42,0.7),rgba(0,180,216,0.2))]"></div>
 
-    <div class="relative flex items-center">
+    <div class="relative flex items-center px-6 py-10 sm:px-10 sm:py-14 lg:px-12 lg:py-16">
       <div class="w-full max-w-6xl space-y-5 text-left">
         <h1 class="max-w-5xl text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
           The 14th International Conference on Intelligent and Scalable Processing Systems (ISPS 2027)

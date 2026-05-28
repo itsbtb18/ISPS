@@ -4,16 +4,7 @@
 
 {% block content %}
 <div class="space-y-8">
-  <nav class="text-sm text-slate-500" aria-label="Breadcrumb">
-    <ol class="flex flex-wrap items-center gap-2">
-      <li><a href="{% url 'home' %}" class="font-medium text-slate-600 transition hover:text-skybrand">Home</a></li>
-      <li class="text-slate-300">/</li>
-      <li class="font-medium text-skybrand">Attending</li>
-    </ol>
-  </nav>
-
   <section class="space-y-4">
-    <p class="inline-flex rounded-full bg-skybrand/10 px-4 py-2 text-sm font-semibold text-skybrand">ISPS 2027</p>
     <h1 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Visa Information</h1>
     <p class="max-w-3xl text-base leading-7 text-slate-600">Delegates requiring a visa to enter Algeria should begin the process early and request the official invitation letter from USTHB.</p>
   </section>
@@ -37,15 +28,5 @@
       </ul>
     </aside>
   </section>
-</div>
-{% endblock %}{% extends "base.html" %}
-
-{% block title %}Visa Information | ISPS 2027{% endblock %}
-
-{% block content %}
-<div class="space-y-4">
-  <p class="inline-flex rounded-full bg-skybrand/10 px-4 py-2 text-sm font-semibold text-skybrand">ISPS 2027</p>
-  <h1 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Visa Information</h1>
-  <p class="max-w-3xl text-base leading-7 text-slate-600">This page is reserved for visa guidance and travel requirements.</p>
 </div>
 {% endblock %}
