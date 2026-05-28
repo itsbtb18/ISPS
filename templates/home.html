@@ -6,16 +6,12 @@
 {% block content %}
 <div class="space-y-8">
   <section class="relative isolate w-screen overflow-hidden bg-slate-900 px-6 py-10 shadow-soft sm:px-10 sm:py-14 lg:px-12 lg:py-16">
+    <div class="absolute inset-0 bg-[url('{% static 'images/algiers_bg.jpg' %}')] bg-cover bg-center bg-no-repeat"></div>
     <div class="absolute inset-0 bg-slate-950/55"></div>
-    <div class="absolute inset-0 bg-[linear-gradient(135deg,rgba(15,23,42,0.92),rgba(15,23,42,0.72),rgba(0,180,216,0.22))]"></div>
-    <div class="absolute inset-0 bg-[url('{% static 'images/algiers_bg.jpg' %}')] bg-cover bg-center bg-no-repeat opacity-35"></div>
+    <div class="absolute inset-0 bg-[linear-gradient(135deg,rgba(15,23,42,0.86),rgba(15,23,42,0.7),rgba(0,180,216,0.2))]"></div>
 
-    <div class="relative grid items-center gap-8 lg:grid-cols-[0.9fr_1.7fr] lg:gap-10">
-      <div class="flex justify-center lg:justify-start">
-        <img src="{% static 'images/isps_logo.png' %}" alt="ISPS 2027" class="h-32 w-auto sm:h-40 lg:h-44">
-      </div>
-
-      <div class="space-y-5 text-center lg:text-left">
+    <div class="relative flex items-center">
+      <div class="w-full max-w-6xl space-y-5 text-left">
         <h1 class="max-w-5xl text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
           The 14th International Conference on Intelligent and Scalable Processing Systems (ISPS 2027)
         </h1>
@@ -31,93 +27,65 @@
     </div>
   </section>
 
-  <section class="grid gap-8 lg:grid-cols-[1.65fr_0.95fr]">
-    <div class="space-y-8">
-      <div class="space-y-4">
-        <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-          Bridging Innovation and Scale
-        </h2>
-        <p class="max-w-3xl text-base leading-8 text-slate-600 sm:text-lg">
-          The international ISPS conference, organized at USTHB, stands as a major academic forum for research on intelligent and scalable processing systems, bringing together researchers, practitioners, and doctoral students around concrete scientific and technological challenges.
-        </p>
-      </div>
-
-      <div class="rounded-[1.75rem] border border-skybrand/15 bg-skybrand/5 p-6 sm:p-8">
-        <div class="mb-5 inline-flex rounded-full bg-white px-4 py-2 text-sm font-semibold text-skybrand shadow-sm ring-1 ring-skybrand/10">
-          Why Attend?
+  <section class="px-6 sm:px-10 lg:px-12">
+    <div class="grid gap-8 lg:grid-cols-[1.65fr_0.95fr]">
+      <div class="space-y-8">
+        <div class="space-y-4">
+          <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+            Bridging Innovation and Scale
+          </h2>
+          <p class="max-w-3xl text-base leading-8 text-slate-600 sm:text-lg">
+            The international ISPS conference, organized at USTHB, stands as a major academic forum for research on intelligent and scalable processing systems, bringing together researchers, practitioners, and doctoral students around concrete scientific and technological challenges.
+          </p>
         </div>
 
-        <div class="grid gap-4">
-          <article class="group rounded-2xl border border-white/70 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-skybrand/20 hover:shadow-md">
-            <div class="flex items-start gap-4">
-              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-skybrand/10 text-skybrand">
-                <span class="text-lg font-bold">01</span>
-              </div>
-              <div>
-                <h3 class="text-lg font-semibold text-slate-900">Top-Tier Research</h3>
-                <p class="mt-2 text-sm leading-7 text-slate-600">Access leading advances in artificial intelligence, intelligent systems, and distributed architectures within a rigorous academic setting.</p>
-              </div>
-            </div>
-          </article>
+        <div class="rounded-[1.75rem] border border-skybrand/15 bg-skybrand/5 p-6 sm:p-8">
+          <div class="mb-5 inline-flex rounded-full bg-white px-4 py-2 text-sm font-semibold text-skybrand shadow-sm ring-1 ring-skybrand/10">
+            Why Attend?
+          </div>
 
-          <article class="group rounded-2xl border border-white/70 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-skybrand/20 hover:shadow-md">
-            <div class="flex items-start gap-4">
-              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-skybrand/10 text-skybrand">
-                <span class="text-lg font-bold">02</span>
+          <div class="grid gap-4">
+            <article class="group rounded-2xl border border-white/70 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-skybrand/20 hover:shadow-md">
+              <div class="flex items-start gap-4">
+                <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-skybrand/10 text-skybrand">
+                  <span class="text-lg font-bold">01</span>
+                </div>
+                <div>
+                  <h3 class="text-lg font-semibold text-slate-900">Top-Tier Research</h3>
+                  <p class="mt-2 text-sm leading-7 text-slate-600">Access leading advances in artificial intelligence, intelligent systems, and distributed architectures within a rigorous academic setting.</p>
+                </div>
               </div>
-              <div>
-                <h3 class="text-lg font-semibold text-slate-900">Industry Impact</h3>
-                <p class="mt-2 text-sm leading-7 text-slate-600">Create meaningful connections with the regional economic ecosystem and open the door to impactful collaborations.</p>
-              </div>
-            </div>
-          </article>
+            </article>
 
-          <article class="group rounded-2xl border border-white/70 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-skybrand/20 hover:shadow-md">
-            <div class="flex items-start gap-4">
-              <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-skybrand/10 text-skybrand">
-                <span class="text-lg font-bold">03</span>
+            <article class="group rounded-2xl border border-white/70 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-skybrand/20 hover:shadow-md">
+              <div class="flex items-start gap-4">
+                <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-skybrand/10 text-skybrand">
+                  <span class="text-lg font-bold">02</span>
+                </div>
+                <div>
+                  <h3 class="text-lg font-semibold text-slate-900">Industry Impact</h3>
+                  <p class="mt-2 text-sm leading-7 text-slate-600">Create meaningful connections with the regional economic ecosystem and open the door to impactful collaborations.</p>
+                </div>
               </div>
-              <div>
-                <h3 class="text-lg font-semibold text-slate-900">Prime Location</h3>
-                <p class="mt-2 text-sm leading-7 text-slate-600">Discover the scientific community of USTHB in Algiers and experience a venue rooted in academic excellence.</p>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </div>
+            </article>
 
-    <aside class="space-y-8">
-      <div class="overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white shadow-soft">
-        <div class="relative aspect-[4/5] bg-slate-100">
-          <div class="absolute inset-0 bg-[linear-gradient(180deg,rgba(15,23,42,0.08),rgba(15,23,42,0.18))]"></div>
-          <div class="absolute inset-0 bg-[url('{% static 'images/isps_badge.png' %}')] bg-contain bg-center bg-no-repeat opacity-95"></div>
-          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-white/90 via-white/40 to-transparent p-4">
-            <div class="rounded-2xl border border-slate-200 bg-white/90 px-4 py-3 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur-sm">
-              14th Edition Conference Badge Preview
-            </div>
+            <article class="group rounded-2xl border border-white/70 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-skybrand/20 hover:shadow-md">
+              <div class="flex items-start gap-4">
+                <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-skybrand/10 text-skybrand">
+                  <span class="text-lg font-bold">03</span>
+                </div>
+                <div>
+                  <h3 class="text-lg font-semibold text-slate-900">Prime Location</h3>
+                  <p class="mt-2 text-sm leading-7 text-slate-600">Discover the scientific community of USTHB in Algiers and experience a venue rooted in academic excellence.</p>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
       </div>
 
-      <div class="rounded-[1.75rem] border border-slate-200 bg-white p-6 shadow-soft">
-        <h2 class="text-xl font-bold tracking-tight text-slate-900">Latest News</h2>
-        <div class="mt-6 space-y-5">
-          <article class="relative pl-6">
-            <span class="absolute left-0 top-1 h-3 w-3 rounded-full bg-skybrand ring-4 ring-skybrand/15"></span>
-            <div class="absolute left-[5px] top-4 h-full w-px bg-slate-200"></div>
-            <p class="text-sm font-semibold text-skybrand">Jan 2027</p>
-            <p class="mt-2 text-sm leading-7 text-slate-600">Preliminary website launched. Stay tuned for specific Call for Papers (CFP) deadlines.</p>
-          </article>
-
-          <article class="relative pl-6">
-            <span class="absolute left-0 top-1 h-3 w-3 rounded-full bg-skybrand ring-4 ring-skybrand/15"></span>
-            <p class="text-sm font-semibold text-skybrand">Dec 2026</p>
-            <p class="mt-2 text-sm leading-7 text-slate-600">Venue Confirmed: We are excited to host this year's event in the heart of USTHB, Algiers.</p>
-          </article>
-        </div>
-      </div>
-    </aside>
+      <aside class="space-y-8"></aside>
+    </div>
   </section>
 </div>
 {% endblock %}
